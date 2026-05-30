@@ -1,0 +1,79 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Indomie Goreng",
+      "price": 3500,
+      "stock": 100,
+      "category": "Makanan",
+      "created_at": "30/5/2026, 10.31.12",
+      "updated_at": "30/5/2026, 10.31.12"
+    },
+    {
+      "id": 2,
+      "name": "Aqua 600ml",
+      "price": 4000,
+      "stock": 200,
+      "category": "Minuman",
+      "created_at": "30/5/2026, 10.31.12",
+      "updated_at": "30/5/2026, 10.31.12"
+    },
+    {
+      "id": 3,
+      "name": "Pulpen Pilot",
+      "price": 5000,
+      "stock": 50,
+      "category": "Alat Tulis",
+      "created_at": "30/5/2026, 10.31.12",
+      "updated_at": "30/5/2026, 10.31.12"
+    },
+    {
+      "id": 4,
+      "name": "Roti Tawar Sari Roti",
+      "price": 15000,
+      "stock": 30,
+      "category": "Makanan",
+      "created_at": "30/5/2026, 10.31.12",
+      "updated_at": "30/5/2026, 10.31.12"
+    },
+    {
+      "id": 5,
+      "name": "Teh Botol Sosro",
+      "price": 5000,
+      "stock": 120,
+      "category": "Minuman",
+      "created_at": "30/5/2026, 10.31.12",
+      "updated_at": "30/5/2026, 10.31.12"
+    },
+    {
+      "id": 6,
+      "name": "Buku Tulis Sidu",
+      "price": 8000,
+      "stock": 75,
+      "category": "Alat Tulis",
+      "created_at": "30/5/2026, 10.31.12",
+      "updated_at": "30/5/2026, 10.31.12"
+    },
+    {
+      "id": 7,
+      "name": "Chitato Original",
+      "price": 12000,
+      "stock": 60,
+      "category": "Makanan",
+      "created_at": "30/5/2026, 10.31.12",
+      "updated_at": "30/5/2026, 10.31.12"
+    },
+    {
+      "id": 8,
+      "name": "Pocari Sweat 500ml",
+      "price": 8500,
+      "stock": 80,
+      "category": "Minuman",
+      "created_at": "30/5/2026, 10.31.12",
+      "updated_at": "30/5/2026, 10.31.12"
+    }
+  ],
+  "meta": {
+    "lastId": 9
+  }
+}
