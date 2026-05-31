@@ -15,16 +15,16 @@ REST API sederhana untuk manajemen produk menggunakan **Node.js + Express.js**.
 products-api/
 ├── src/
 │   ├── controllers/
-│   │   └── productController.js   # Logic tiap endpoint
+│   │   └── productController.js
 │   ├── db/
-│   │   ├── database.js            # Database layer (JSON)
-│   │   ├── products.json          # File penyimpanan data
-│   │   └── seed.js                # Script isi data awal
+│   │   ├── database.js
+│   │   ├── products.json
+│   │   └── seed.js
 │   ├── middleware/
-│   │   └── validate.js            # Validasi input request
+│   │   └── validate.js
 │   └── routes/
-│       └── productRoutes.js       # Definisi route
-├── app.js                         # Entry point
+│       └── productRoutes.js
+├── app.js
 └── package.json
 ```
 
@@ -47,11 +47,7 @@ npm run seed
 ### 3. Jalankan Server
 
 ```bash
-# Production
 npm start
-
-# Development (auto-restart)
-npm run dev
 ```
 
 Server berjalan di: `http://localhost:3000`
@@ -67,14 +63,9 @@ Menampilkan semua produk.
 - `category` — filter berdasarkan kategori
 - `search` — cari berdasarkan nama produk
 
-```bash
-# Semua produk
+```
 GET /api/products
-
-# Filter kategori
 GET /api/products?category=Makanan
-
-# Cari produk
 GET /api/products?search=aqua
 ```
 
@@ -173,16 +164,13 @@ Menghapus produk berdasarkan ID.
 ## Contoh Penggunaan dengan cURL
 
 ```bash
-# Tambah produk
 curl -X POST http://localhost:3000/api/products \
   -H "Content-Type: application/json" \
   -d '{"name":"Aqua 600ml","price":4000,"stock":200,"category":"Minuman"}'
 
-# Update stok
 curl -X PUT http://localhost:3000/api/products/1 \
   -H "Content-Type: application/json" \
   -d '{"stock": 150}'
 
-# Hapus produk
 curl -X DELETE http://localhost:3000/api/products/1
 ```
