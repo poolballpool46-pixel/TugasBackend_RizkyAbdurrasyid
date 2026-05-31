@@ -71,9 +71,36 @@
       "category": "Minuman",
       "created_at": "30/5/2026, 10.31.12",
       "updated_at": "30/5/2026, 10.31.12"
+    },
+    {
+      "id": 11,
+      "name": "Indomie Goreng",
+      "price": 3500,
+      "stock": 100,
+      "category": "Makanan",
+      "created_at": "31/5/2026, 18.13.37",
+      "updated_at": "31/5/2026, 18.13.37"
+    },
+    {
+      "id": 12,
+      "name": "Aqua 600ml",
+      "price": 4000,
+      "stock": 50,
+      "category": "Minuman",
+      "created_at": "31/5/2026, 18.13.37",
+      "updated_at": "31/5/2026, 18.13.37"
+    },
+    {
+      "id": 13,
+      "name": "Pulpen Pilot",
+      "price": 5000,
+      "stock": 30,
+      "category": "Alat Tulis",
+      "created_at": "31/5/2026, 18.13.37",
+      "updated_at": "31/5/2026, 18.13.37"
     }
   ],
   "meta": {
-    "lastId": 10
+    "lastId": 13
   }
 }
