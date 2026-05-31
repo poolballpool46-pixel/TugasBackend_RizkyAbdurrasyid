@@ -1,4 +1,5 @@
 node_modules/
+.claude/
 src/db/products.db
 src/db/products.db-shm
 src/db/products.db-wal
