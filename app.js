@@ -7,16 +7,28 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+app.use((req, res, next) => {
+  const start = Date.now();
+  res.on("finish", () => {
+    const duration = Date.now() - start;
+    const time = new Date().toLocaleTimeString("id-ID");
+    console.log(`[${time}] ${req.method} ${req.path} → ${res.statusCode} (${duration}ms)`);
+  });
+  next();
+});
+
 app.get("/", (req, res) => {
   res.json({
-    message: "Products API is running",
-    version: "1.0.0",
-    endpoints: {
-      "GET    /api/products": "Ambil semua produk",
-      "POST   /api/products": "Tambah produk baru",
-      "PUT    /api/products/:id": "Update harga/stok produk",
-      "DELETE /api/products/:id": "Hapus produk",
-    },
+    nama: "Products API",
+    versi: "1.0.0",
+    status: "aktif",
+    endpoints: [
+      "GET    /api/products",
+      "GET    /api/products/:id",
+      "POST   /api/products",
+      "PUT    /api/products/:id",
+      "DELETE /api/products/:id",
+    ],
   });
 });
 
@@ -28,11 +40,12 @@ app.use((req, res) => {
 
 app.use((err, req, res, next) => {
   console.error(err.stack);
-  res.status(500).json({ success: false, message: "Internal server error" });
+  res.status(500).json({ success: false, message: "Terjadi kesalahan pada server" });
 });
 
 app.listen(PORT, () => {
-  console.log(`Server berjalan di http://localhost:${PORT}`);
+  console.log(`\nProducts API berjalan di http://localhost:${PORT}`);
+  console.log("Tekan CTRL+C untuk menghentikan server\n");
 });
 
 module.exports = app;
